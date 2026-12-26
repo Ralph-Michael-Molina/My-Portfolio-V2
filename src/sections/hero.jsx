@@ -64,7 +64,7 @@ export default function Hero() {
                         variants={fadeLeft}
                     >
 
-                        Ralph Molina
+                        Ralph Michael Molina
 
                     </motion.h1>
 
