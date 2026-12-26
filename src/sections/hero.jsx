@@ -20,13 +20,13 @@ const socials = [
     {
         name: "GitHub",
         icon: <FiGithub />,
-        link: "https://github.com/Mollytovvv"
+        link: "https://github.com/Ralph-Michael-Molina"
     },
 
     {
         name: "LinkedIn",
         icon: <FiLinkedin />,
-        link: "https://linkedin.com/in/ralph-molina-2012693a4"
+        link: "https://www.linkedin.com/in/ralph-michael-molina-2012693a4/"
     },
 
     {
