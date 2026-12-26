@@ -16,33 +16,33 @@ import {
 
 const contacts = [
 
-    {
-        title: "Email",
-        value: "ralphmolina.work@gmail.com",
-        icon: <FiMail />,
-        link: "mailto:ralphmolina.work@gmail.com"
-    },
+{
+    title: "Email",
+    value: "ralphmolina.work@gmail.com",
+    icon: <FiMail />,
+    link: "mailto:ralphmolina.work@gmail.com"
+},
 
-    {
-        title: "GitHub",
-        value: "github.com/Mollytovvv",
-        icon: <FiGithub />,
-        link: "https://github.com/Mollytovvv"
-    },
+{
+    title: "GitHub",
+    value: "github.com/Ralph-Michael-Molina",
+    icon: <FiGithub />,
+    link: "https://github.com/Ralph-Michael-Molina"
+},
 
-    {
-        title: "LinkedIn",
-        value: "linkedin.com/in/ralph-molina-2012693a4",
-        icon: <FiLinkedin />,
-        link: "https://linkedin.com/in/ralph-molina-2012693a4"
-    },
+{
+    title: "LinkedIn",
+    value: "linkedin.com/in/ralph-michael-molina-2012693a4",
+    icon: <FiLinkedin />,
+    link: "https://www.linkedin.com/in/ralph-michael-molina-2012693a4/"
+},
 
-    {
-        title: "Resume",
-        value: "Download Resume",
-        icon: <FiDownload />,
-        link: "/CV Ralph Molina.pdf"
-    }
+{
+    title: "Resume",
+    value: "Download Resume",
+    icon: <FiDownload />,
+    link: "/CV Ralph Molina.pdf"
+}
 
 ];
 
